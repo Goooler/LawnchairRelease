@@ -137,8 +137,8 @@ final def parts = versionString.split("\\.")
 final def majorVersion = parts[0]
 final def versionInt = parts[0].toInteger() * 1000000 + parts[1].toInteger() * 10000 + parts[2].toInteger() * 100
 
-final def quickstepMinSdk = "29"
-final def quickstepMaxSdk = "36"
+final def quickstepMinSdk = "35"
+final def quickstepMaxSdk = "37"
 
 android {
     namespace "com.android.launcher3"
